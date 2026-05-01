@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+# build / object files
+build/
+*.o
