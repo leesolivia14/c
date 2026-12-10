@@ -1,0 +1,2 @@
+A linker is the step in the build process that takes your compiled code and connects all the missing pieces into a final executable program.
+
